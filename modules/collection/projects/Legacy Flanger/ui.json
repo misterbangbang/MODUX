@@ -1,0 +1,66 @@
+{
+  "kit": "cyan",
+  "pages": [
+    {
+      "name": "FLANGER",
+      "controls": [
+        {
+          "param": "Speed",
+          "widget": "knob"
+        },
+        {
+          "param": "Sync Speed",
+          "widget": "knob"
+        },
+        {
+          "param": "Depth",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay",
+          "widget": "knob"
+        },
+        {
+          "param": "Phase",
+          "widget": "knob"
+        },
+        {
+          "param": "Feedback",
+          "widget": "knob"
+        },
+        {
+          "param": "VST Mix",
+          "widget": "knob"
+        },
+        {
+          "param": "VST Volume",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "MIX",
+      "controls": [
+        {
+          "param": "Bridge Mix",
+          "widget": "fader"
+        },
+        {
+          "param": "Output",
+          "widget": "fader"
+        },
+        {
+          "param": "Quality",
+          "widget": "switch"
+        }
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff1d2022",
+    "accent": "ff64c7b5",
+    "text": "fff2ece2",
+    "muted": "ffb7bdbe"
+  },
+  "qlinkGroups": "rows"
+}

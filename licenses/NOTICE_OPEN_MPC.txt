@@ -1,0 +1,4 @@
+Open MPC (sd88me, MIT), commit 71d55de2c893be813ae8f46044b0352295075675.
+Reference: wrapper/fast_cores.h and docs/EMULATOR_PORTS.md from the user-supplied ZIP.
+MODUX implements a related, conservative worker-only affinity policy with topology validation,
+inheritance-mask restrictions and no realtime priority change. No Open MPC plugin DSP or ROM redistributed.

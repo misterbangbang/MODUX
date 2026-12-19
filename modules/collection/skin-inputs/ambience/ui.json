@@ -1,0 +1,128 @@
+{
+  "kit": "amber",
+  "pages": [
+    {
+      "name": "SPACE",
+      "controls": [
+        {
+          "param": "Dry Gain",
+          "widget": "knob"
+        },
+        {
+          "param": "Wet Gain",
+          "widget": "knob"
+        },
+        {
+          "param": "Time",
+          "widget": "knob"
+        },
+        {
+          "param": "Low X-Over Freq",
+          "widget": "knob"
+        },
+        {
+          "param": "Low Time Mult",
+          "widget": "knob"
+        },
+        {
+          "param": "High X-Over Freq",
+          "widget": "knob"
+        },
+        {
+          "param": "High Time Mult",
+          "widget": "knob"
+        },
+        {
+          "param": "Room Size",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "TONE",
+      "controls": [
+        {
+          "param": "Quality/Cpu",
+          "widget": "knob"
+        },
+        {
+          "param": "Width",
+          "widget": "knob"
+        },
+        {
+          "param": "Pre-delay",
+          "widget": "knob"
+        },
+        {
+          "param": "Lowshelf Freq",
+          "widget": "knob"
+        },
+        {
+          "param": "Lowshelf Cut",
+          "widget": "knob"
+        },
+        {
+          "param": "Highshelf Freq",
+          "widget": "knob"
+        },
+        {
+          "param": "Highshelf Cut",
+          "widget": "knob"
+        },
+        {
+          "param": "Seed/Variation",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "GATE",
+      "controls": [
+        {
+          "param": "Hold",
+          "widget": "knob"
+        },
+        {
+          "param": "Gating Amount",
+          "widget": "knob"
+        },
+        {
+          "param": "Gating Attack Time",
+          "widget": "knob"
+        },
+        {
+          "param": "Gating Release Time",
+          "widget": "knob"
+        },
+        {
+          "param": "Diffusion",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "MIX",
+      "controls": [
+        {
+          "param": "Bridge Mix",
+          "widget": "fader"
+        },
+        {
+          "param": "Output",
+          "widget": "fader"
+        },
+        {
+          "param": "Quality",
+          "widget": "knob"
+        }
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff1d2022",
+    "accent": "ffedb76c",
+    "text": "fff2ece2",
+    "muted": "ffb7bdbe"
+  },
+  "qlinkGroups": "rows"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Legacy Live",
+  "manufacturer": "MODUX",
+  "version": "0.9.1",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "M39L",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/legacy-live-arm32.so",
+  "file64": "VST/legacy-live-arm64.so",
+  "description": "Live Claw x86 VST audio in a bounded worker, 22 original parameters, 2048-frame latency. Experimental.",
+  "author": "MODUX",
+  "url": "",
+  "license": "GPL-2.0-only"
+}

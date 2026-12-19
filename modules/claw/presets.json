@@ -1,0 +1,186 @@
+[
+  {
+    "index": 3,
+    "name": "Acid Claw",
+    "parameters": {
+      "Wave": 18,
+      "Cutoff": 32,
+      "Resonance": 82,
+      "Env Mod": 65,
+      "Decay": 36,
+      "Accent": 35,
+      "Drive": 48,
+      "Portamento": 20,
+      "Delay Level": 8,
+      "Delay Feed": 25
+    }
+  },
+  {
+    "index": 4,
+    "name": "Sub Claw",
+    "parameters": {
+      "Wave": 10,
+      "Octave": 25,
+      "Cutoff": 24,
+      "Resonance": 12,
+      "Env Mod": 16,
+      "Decay": 70,
+      "Drive": 20,
+      "Portamento": 0,
+      "Delay Level": 0
+    }
+  },
+  {
+    "index": 5,
+    "name": "Rubber Bass",
+    "parameters": {
+      "Wave": 46,
+      "PWM": 37,
+      "Cutoff": 39,
+      "Resonance": 55,
+      "Env Mod": 37,
+      "Decay": 50,
+      "Drive": 37,
+      "Portamento": 12,
+      "Delay Level": 0
+    }
+  },
+  {
+    "index": 6,
+    "name": "Electro Bite",
+    "parameters": {
+      "Wave": 64,
+      "PWM": 27,
+      "Cutoff": 67,
+      "Resonance": 34,
+      "Env Mod": 48,
+      "Decay": 43,
+      "Accent": 22,
+      "Drive": 60,
+      "Portamento": 0,
+      "Delay Level": 9
+    }
+  },
+  {
+    "index": 7,
+    "name": "Dark Techno",
+    "parameters": {
+      "Wave": 20,
+      "Cutoff": 22,
+      "Resonance": 50,
+      "Env Mod": 30,
+      "Decay": 55,
+      "Drive": 70,
+      "Portamento": 0,
+      "Delay Level": 13,
+      "Delay Feed": 24
+    }
+  },
+  {
+    "index": 8,
+    "name": "Classic Mono",
+    "parameters": {
+      "Wave": 20,
+      "Cutoff": 75,
+      "Resonance": 22,
+      "Env Mod": 25,
+      "Decay": 65,
+      "Drive": 34,
+      "Portamento": 5,
+      "Delay Level": 0
+    }
+  },
+  {
+    "index": 9,
+    "name": "PWM Pulse",
+    "parameters": {
+      "Wave": 60,
+      "PWM": 55,
+      "PWM Mode": 45,
+      "Cutoff": 62,
+      "Resonance": 25,
+      "Env Mod": 30,
+      "Decay": 65,
+      "Drive": 32,
+      "Portamento": 12,
+      "Delay Level": 15
+    }
+  },
+  {
+    "index": 10,
+    "name": "Claw Lead",
+    "parameters": {
+      "Octave": 65,
+      "Wave": 35,
+      "Cutoff": 84,
+      "Resonance": 47,
+      "Env Mod": 29,
+      "Decay": 78,
+      "Drive": 48,
+      "Portamento": 32,
+      "Delay Level": 21,
+      "Delay Feed": 30
+    }
+  },
+  {
+    "index": 11,
+    "name": "Space Echo",
+    "parameters": {
+      "Wave": 18,
+      "Cutoff": 65,
+      "Resonance": 35,
+      "Env Mod": 20,
+      "Decay": 68,
+      "Drive": 35,
+      "Portamento": 20,
+      "Delay Level": 52,
+      "Delay Time": 43,
+      "Delay Feed": 42
+    }
+  },
+  {
+    "index": 12,
+    "name": "Laser Cut",
+    "parameters": {
+      "Wave": 32,
+      "Cutoff": 45,
+      "Resonance": 80,
+      "Env Mod": 75,
+      "Decay": 19,
+      "Drive": 40,
+      "Portamento": 0,
+      "Delay Level": 7
+    }
+  },
+  {
+    "index": 13,
+    "name": "Grit Bass",
+    "parameters": {
+      "Wave": 52,
+      "Cutoff": 52,
+      "Resonance": 30,
+      "Env Mod": 55,
+      "Decay": 45,
+      "Drive": 84,
+      "VST Volume": 65,
+      "Portamento": 0,
+      "Delay Level": 0
+    }
+  },
+  {
+    "index": 14,
+    "name": "Retro Glide",
+    "parameters": {
+      "Wave": 24,
+      "Cutoff": 58,
+      "Resonance": 42,
+      "Env Mod": 35,
+      "Decay": 70,
+      "Drive": 48,
+      "Portamento": 85,
+      "Delay Level": 25,
+      "Delay Time": 31,
+      "Delay Feed": 28
+    }
+  }
+]

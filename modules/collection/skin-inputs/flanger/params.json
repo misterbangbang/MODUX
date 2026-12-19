@@ -1,0 +1,297 @@
+{
+  "name": "Legacy Flanger",
+  "vendor": "MODUX",
+  "uid": "M4FL",
+  "uidInt": 1295271500,
+  "version": 1200,
+  "isInstrument": false,
+  "numInputs": 2,
+  "numOutputs": 2,
+  "numPrograms": 3,
+  "mpe": false,
+  "programs": [
+    "Dry (no DLL)",
+    "Dry path test",
+    "Full rate test"
+  ],
+  "params": [
+    {
+      "index": 0,
+      "id": null,
+      "name": "Output",
+      "label": "dB",
+      "display": "-3.0",
+      "default": 0.925,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 1,
+      "id": null,
+      "name": "Reserved 0",
+      "label": "%",
+      "display": "0.0",
+      "default": 0.0,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 2,
+      "id": null,
+      "name": "Speed",
+      "label": "%",
+      "display": "33.8",
+      "default": 0.337754,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 3,
+      "id": null,
+      "name": "Sync Speed",
+      "label": "%",
+      "display": "0.0",
+      "default": 0.0,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 4,
+      "id": null,
+      "name": "Depth",
+      "label": "%",
+      "display": "59.0",
+      "default": 0.589905,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 5,
+      "id": null,
+      "name": "Delay",
+      "label": "%",
+      "display": "4.8",
+      "default": 0.0476851,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 6,
+      "id": null,
+      "name": "Phase",
+      "label": "%",
+      "display": "100.0",
+      "default": 1.0,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 7,
+      "id": null,
+      "name": "Feedback",
+      "label": "%",
+      "display": "42.9",
+      "default": 0.429416,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 8,
+      "id": null,
+      "name": "VST Mix",
+      "label": "%",
+      "display": "60.5",
+      "default": 0.604818,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 9,
+      "id": null,
+      "name": "VST Volume",
+      "label": "%",
+      "display": "75.9",
+      "default": 0.758906,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 10,
+      "id": null,
+      "name": "Reserved 9",
+      "label": "%",
+      "display": "0.0",
+      "default": 0.0,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 11,
+      "id": null,
+      "name": "Reserved 10",
+      "label": "%",
+      "display": "0.0",
+      "default": 0.0,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 12,
+      "id": null,
+      "name": "Reserved 11",
+      "label": "%",
+      "display": "0.0",
+      "default": 0.0,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 13,
+      "id": null,
+      "name": "Reserved 12",
+      "label": "%",
+      "display": "0.0",
+      "default": 0.0,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 14,
+      "id": null,
+      "name": "Reserved 13",
+      "label": "%",
+      "display": "0.0",
+      "default": 0.0,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 15,
+      "id": null,
+      "name": "Reserved 14",
+      "label": "%",
+      "display": "0.0",
+      "default": 0.0,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 16,
+      "id": null,
+      "name": "Reserved 15",
+      "label": "%",
+      "display": "0.0",
+      "default": 0.0,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 17,
+      "id": null,
+      "name": "Reserved 16",
+      "label": "%",
+      "display": "0.0",
+      "default": 0.0,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 18,
+      "id": null,
+      "name": "Reserved 17",
+      "label": "%",
+      "display": "0.0",
+      "default": 0.0,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 19,
+      "id": null,
+      "name": "Reserved 18",
+      "label": "%",
+      "display": "0.0",
+      "default": 0.0,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 20,
+      "id": null,
+      "name": "Reserved 19",
+      "label": "%",
+      "display": "0.0",
+      "default": 0.0,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 21,
+      "id": null,
+      "name": "Reserved 20",
+      "label": "%",
+      "display": "0.0",
+      "default": 0.0,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 22,
+      "id": null,
+      "name": "Reserved 21",
+      "label": "%",
+      "display": "0.0",
+      "default": 0.0,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 23,
+      "id": null,
+      "name": "Bridge Mix",
+      "label": "%",
+      "display": "60.0",
+      "default": 0.8,
+      "automatable": true,
+      "kind": "float",
+      "choices": []
+    },
+    {
+      "index": 24,
+      "id": null,
+      "name": "Quality",
+      "label": "",
+      "display": "Eco",
+      "default": 0.0,
+      "automatable": true,
+      "kind": "choice",
+      "choices": [
+        "Eco",
+        "Full"
+      ]
+    }
+  ]
+}

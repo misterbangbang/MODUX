@@ -1,0 +1,120 @@
+{
+  "kit": "cyan",
+  "pages": [
+    {
+      "name": "OSC",
+      "controls": [
+        {
+          "param": "Wave",
+          "widget": "knob"
+        },
+        {
+          "param": "Octave",
+          "widget": "knob"
+        },
+        {
+          "param": "Tune",
+          "widget": "knob"
+        },
+        {
+          "param": "Portamento",
+          "widget": "knob"
+        },
+        {
+          "param": "PWM",
+          "widget": "knob"
+        },
+        {
+          "param": "PWM Mode",
+          "widget": "knob"
+        },
+        {
+          "param": "Pan",
+          "widget": "knob"
+        },
+        {
+          "param": "Pan Mode",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "FILTER",
+      "controls": [
+        {
+          "param": "Cutoff",
+          "widget": "knob"
+        },
+        {
+          "param": "Resonance",
+          "widget": "knob"
+        },
+        {
+          "param": "Env Mod",
+          "widget": "knob"
+        },
+        {
+          "param": "Decay",
+          "widget": "knob"
+        },
+        {
+          "param": "Filter Type",
+          "widget": "knob"
+        },
+        {
+          "param": "Accent",
+          "widget": "knob"
+        },
+        {
+          "param": "Cutoff Vel",
+          "widget": "knob"
+        },
+        {
+          "param": "Accent Vel",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "FX",
+      "controls": [
+        {
+          "param": "Drive",
+          "widget": "knob"
+        },
+        {
+          "param": "Drive Vel",
+          "widget": "knob"
+        },
+        {
+          "param": "VST Volume",
+          "widget": "fader"
+        },
+        {
+          "param": "Output",
+          "widget": "fader"
+        },
+        {
+          "param": "Delay Level",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay Time",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay Feed",
+          "widget": "knob"
+        },
+        "empty"
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff111a20",
+    "accent": "ff4bceb3",
+    "text": "fff0f8f7",
+    "muted": "ffacbfbd"
+  },
+  "qlinkGroups": "rows"
+}

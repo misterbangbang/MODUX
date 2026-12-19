@@ -1,0 +1,50 @@
+{
+  "kit": "amber",
+  "pages": [
+    {
+      "name": "TUBE",
+      "controls": [
+        {
+          "param": "Input",
+          "widget": "knob"
+        },
+        {
+          "param": "Drive",
+          "widget": "knob"
+        },
+        {
+          "param": "VST Mix",
+          "widget": "knob"
+        },
+        {
+          "param": "VST Volume",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "MIX",
+      "controls": [
+        {
+          "param": "Bridge Mix",
+          "widget": "fader"
+        },
+        {
+          "param": "Output",
+          "widget": "fader"
+        },
+        {
+          "param": "Quality",
+          "widget": "switch"
+        }
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff1d2022",
+    "accent": "ffedb76c",
+    "text": "fff2ece2",
+    "muted": "ffb7bdbe"
+  },
+  "qlinkGroups": "rows"
+}

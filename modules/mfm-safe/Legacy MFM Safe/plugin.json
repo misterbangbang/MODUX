@@ -1,0 +1,47 @@
+{
+  "name": "Legacy MFM Safe",
+  "manufacturer": "MODUX",
+  "version": "0.10.1",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "M4SF",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Delay",
+  "file32": "VST/legacy-mfm-safe-arm32.so",
+  "file64": "VST/legacy-mfm-safe-arm64.so",
+  "description": "Experimental safe dry path, original MFM x86 DSP, Eco/Full guest rates and USB diagnostic.",
+  "author": "MODUX",
+  "url": "",
+  "license": "GPL-2.0-only",
+  "shortName": "MFM Safe",
+  "knobs": [
+    {
+      "parameter": 112,
+      "label": "Safe Mix"
+    },
+    {
+      "parameter": 7,
+      "label": "Delay 1"
+    },
+    {
+      "parameter": 12,
+      "label": "FB 1-1"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 19,
+      "label": "Delay 2"
+    },
+    {
+      "parameter": 24,
+      "label": "FB 1-2"
+    },
+    {
+      "parameter": 113,
+      "label": "Quality"
+    }
+  ]
+}

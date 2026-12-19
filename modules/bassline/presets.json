@@ -1,0 +1,193 @@
+[
+  {
+    "index": 3,
+    "name": "Deep Sub",
+    "parameters": {
+      "Saw Level": 20,
+      "Sub Level": 100,
+      "Pulse Level": 0,
+      "Cutoff": 30,
+      "Resonance": 8,
+      "Filter Env": 30,
+      "Decay": 38,
+      "Portamento": 0
+    },
+    "quality": "Lite"
+  },
+  {
+    "index": 4,
+    "name": "Acid Bite",
+    "parameters": {
+      "Saw Level": 100,
+      "Sub Level": 12,
+      "Cutoff": 28,
+      "Resonance": 80,
+      "Filter Env": 87,
+      "Decay": 34,
+      "Filter Drive": 22,
+      "Portamento": 12
+    },
+    "quality": "Lite"
+  },
+  {
+    "index": 5,
+    "name": "Rubber Bass",
+    "parameters": {
+      "Saw Level": 24,
+      "Pulse Level": 90,
+      "Sub Level": 65,
+      "Pulse Width": 43,
+      "Cutoff": 37,
+      "Resonance": 43,
+      "Filter Env": 62,
+      "Decay": 44,
+      "Portamento": 15
+    },
+    "quality": "Lite"
+  },
+  {
+    "index": 6,
+    "name": "Analog Punch",
+    "parameters": {
+      "Saw Level": 85,
+      "Pulse Level": 40,
+      "Sub Level": 90,
+      "Pulse Width": 22,
+      "Cutoff": 61,
+      "Resonance": 17,
+      "Filter Env": 82,
+      "Decay": 20,
+      "Portamento": 0,
+      "Filter Drive": 13
+    },
+    "quality": "Lite"
+  },
+  {
+    "index": 7,
+    "name": "Dark Techno",
+    "parameters": {
+      "Saw Level": 82,
+      "Sub Level": 70,
+      "Cutoff": 22,
+      "Resonance": 50,
+      "Filter Env": 52,
+      "Decay": 33,
+      "Filter Drive": 25,
+      "Portamento": 0
+    },
+    "quality": "Lite"
+  },
+  {
+    "index": 8,
+    "name": "Electro Square",
+    "parameters": {
+      "Saw Level": 0,
+      "Pulse Level": 100,
+      "Sub Level": 48,
+      "Pulse Width": 0,
+      "Cutoff": 67,
+      "Resonance": 15,
+      "Filter Env": 50,
+      "Decay": 47,
+      "Portamento": 0
+    },
+    "quality": "Lite"
+  },
+  {
+    "index": 9,
+    "name": "Warm Vintage",
+    "parameters": {
+      "Saw Level": 65,
+      "Pulse Level": 40,
+      "Sub Level": 40,
+      "Pulse Width": 30,
+      "Cutoff": 48,
+      "Resonance": 21,
+      "Filter Env": 49,
+      "Decay": 65,
+      "Portamento": 20
+    },
+    "quality": "Lite"
+  },
+  {
+    "index": 10,
+    "name": "PWM Motion",
+    "parameters": {
+      "Saw Level": 0,
+      "Pulse Level": 100,
+      "Sub Level": 18,
+      "Pulse Width": 40,
+      "PWM Mode": 50,
+      "LFO Rate": 34,
+      "Cutoff": 66,
+      "Resonance": 25,
+      "Filter Env": 55,
+      "Decay": 58,
+      "Portamento": 5
+    },
+    "quality": "Lite"
+  },
+  {
+    "index": 11,
+    "name": "Rave Lead",
+    "parameters": {
+      "Saw Level": 100,
+      "Pulse Level": 35,
+      "Sub Level": 0,
+      "Cutoff": 84,
+      "Resonance": 46,
+      "Filter Env": 38,
+      "Decay": 54,
+      "Portamento": 30,
+      "Filter Drive": 20
+    },
+    "quality": "Lite"
+  },
+  {
+    "index": 12,
+    "name": "Laser Resonance",
+    "parameters": {
+      "Saw Level": 80,
+      "Sub Level": 0,
+      "Cutoff": 46,
+      "Resonance": 85,
+      "Filter Env": 75,
+      "Decay": 16,
+      "Portamento": 0,
+      "Filter Drive": 10
+    },
+    "quality": "Lite"
+  },
+  {
+    "index": 13,
+    "name": "Retro Noise Bass",
+    "parameters": {
+      "Saw Level": 45,
+      "Pulse Level": 60,
+      "Sub Level": 78,
+      "Noise Level": 18,
+      "Cutoff": 40,
+      "Resonance": 30,
+      "Filter Env": 64,
+      "Decay": 27,
+      "Portamento": 0
+    },
+    "quality": "Lite"
+  },
+  {
+    "index": 14,
+    "name": "Glide Bass",
+    "parameters": {
+      "Saw Level": 85,
+      "Sub Level": 60,
+      "Pulse Level": 35,
+      "Pulse Width": 28,
+      "Cutoff": 55,
+      "Resonance": 35,
+      "Filter Env": 64,
+      "Decay": 46,
+      "Portamento": 80
+    },
+    "quality": "Lite"
+  }
+]

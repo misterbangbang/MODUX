@@ -1,0 +1,62 @@
+{
+  "kit": "cyan",
+  "pages": [
+    {
+      "name": "EQ",
+      "controls": [
+        {
+          "param": "Shelf Intensity",
+          "widget": "knob"
+        },
+        {
+          "param": "Q",
+          "widget": "knob"
+        },
+        {
+          "param": "Bass Lift",
+          "widget": "knob"
+        },
+        {
+          "param": "VST Mix",
+          "widget": "knob"
+        },
+        {
+          "param": "VST Volume",
+          "widget": "knob"
+        },
+        {
+          "param": "On / Off",
+          "widget": "knob"
+        },
+        {
+          "param": "Center Freq",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "MIX",
+      "controls": [
+        {
+          "param": "Bridge Mix",
+          "widget": "fader"
+        },
+        {
+          "param": "Output",
+          "widget": "fader"
+        },
+        {
+          "param": "Quality",
+          "widget": "knob"
+        }
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff1d2022",
+    "accent": "ff64c7b5",
+    "text": "fff2ece2",
+    "muted": "ffb7bdbe"
+  },
+  "qlinkGroups": "rows"
+}

@@ -1,0 +1,8 @@
+MODUX MFM Safe 0.10.1
+status=closed by host
+ready=0 fault=0
+host_sample_rate=44100 guest_sample_rate=44100
+callbacks=1379 input_channels_seen=2
+submitted=344 rendered=344 matched=337 late=0 overruns=0
+input_peak=0.320404 guest_peak=0.675152 output_peak=0.277008
+worker_mean_us=8730 worker_max_us=23505

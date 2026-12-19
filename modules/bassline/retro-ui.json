@@ -1,0 +1,209 @@
+{
+  "kit": {
+    "theme": "amber",
+    "accent": "ffeaa45c"
+  },
+  "pages": [
+    {
+      "name": "OSC",
+      "controls": [
+        {
+          "param": "Saw Level",
+          "widget": "knob"
+        },
+        {
+          "param": "Pulse Level",
+          "widget": "knob"
+        },
+        {
+          "param": "Sub Level",
+          "widget": "knob"
+        },
+        {
+          "param": "Sub Type",
+          "widget": "knob"
+        },
+        {
+          "param": "Noise Level",
+          "widget": "knob"
+        },
+        {
+          "param": "VCO Range",
+          "widget": "knob"
+        },
+        {
+          "param": "Pulse Width",
+          "widget": "knob"
+        },
+        {
+          "param": "PWM Mode",
+          "widget": "knob"
+        }
+      ],
+      "background": "retro_identity.png"
+    },
+    {
+      "name": "FILTER",
+      "controls": [
+        {
+          "param": "Cutoff",
+          "widget": "knob"
+        },
+        {
+          "param": "Resonance",
+          "widget": "knob"
+        },
+        {
+          "param": "Filter Env",
+          "widget": "knob"
+        },
+        {
+          "param": "Filter Mod",
+          "widget": "knob"
+        },
+        {
+          "param": "Filter Key",
+          "widget": "knob"
+        },
+        {
+          "param": "Filter Drive",
+          "widget": "knob"
+        },
+        {
+          "param": "Vel Cutoff",
+          "widget": "knob"
+        },
+        {
+          "param": "Filter Bend",
+          "widget": "knob"
+        }
+      ],
+      "background": "retro_identity.png"
+    },
+    {
+      "name": "ENV",
+      "controls": [
+        {
+          "param": "Attack",
+          "widget": "knob"
+        },
+        {
+          "param": "Decay",
+          "widget": "knob"
+        },
+        {
+          "param": "Sustain",
+          "widget": "knob"
+        },
+        {
+          "param": "Release",
+          "widget": "knob"
+        },
+        {
+          "param": "VCA Mode",
+          "widget": "knob"
+        },
+        {
+          "param": "Env Mode",
+          "widget": "knob"
+        },
+        {
+          "param": "Volume",
+          "widget": "knob"
+        },
+        {
+          "param": "Unison",
+          "widget": "knob"
+        }
+      ],
+      "background": "retro_identity.png"
+    },
+    {
+      "name": "MOD",
+      "controls": [
+        {
+          "param": "LFO Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO Wave",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO Sync",
+          "widget": "knob"
+        },
+        {
+          "param": "VCO Mod",
+          "widget": "knob"
+        },
+        {
+          "param": "Master Pitch",
+          "widget": "knob"
+        },
+        {
+          "param": "Portamento",
+          "widget": "knob"
+        },
+        {
+          "param": "Porta Mode",
+          "widget": "knob"
+        },
+        {
+          "param": "Transpose",
+          "widget": "knob"
+        }
+      ],
+      "background": "retro_identity.png"
+    },
+    {
+      "name": "ARP",
+      "controls": [
+        {
+          "param": "Arp Enable",
+          "widget": "knob"
+        },
+        {
+          "param": "Arp Mode",
+          "widget": "knob"
+        },
+        {
+          "param": "Arp Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Pitch Bend",
+          "widget": "knob"
+        },
+        {
+          "param": "Mod Bend",
+          "widget": "knob"
+        }
+      ],
+      "background": "retro_identity.png"
+    },
+    {
+      "name": "BRIDGE",
+      "controls": [
+        {
+          "param": "Output",
+          "widget": "knob"
+        },
+        {
+          "param": "Quality",
+          "widget": "switch"
+        }
+      ],
+      "background": "retro_identity.png"
+    }
+  ],
+  "style": {
+    "background": "ff1f1918",
+    "accent": "ffeaa45c",
+    "text": "fff8ebd5",
+    "muted": "ffdcc4a5"
+  },
+  "qlinkGroups": "rows",
+  "knobImage": "retro_knob.png",
+  "knobFrames": 127
+}

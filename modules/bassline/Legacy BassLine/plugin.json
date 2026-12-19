@@ -1,0 +1,55 @@
+{
+  "name": "Legacy BassLine",
+  "manufacturer": "MODUX",
+  "version": "0.13.2",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "M4BL",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synthesizer",
+  "file32": "VST/legacy-bassline-arm32.so",
+  "file64": "VST/legacy-bassline-arm64.so",
+  "description": "Original TAL-BassLine Windows PE32 VST2; native MODUX controls, optional worker affinity and measured timing. Experimental.",
+  "author": "MODUX",
+  "url": "",
+  "license": "GPL-2.0-only",
+  "shortName": "BassLine",
+  "knobs": [
+    {
+      "parameter": 19,
+      "label": "Cutoff"
+    },
+    {
+      "parameter": 20,
+      "label": "Resonance"
+    },
+    {
+      "parameter": 27,
+      "label": "Decay"
+    },
+    {
+      "parameter": 30,
+      "label": "Filter Drive"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 8,
+      "label": "Saw Level"
+    },
+    {
+      "parameter": 7,
+      "label": "Pulse Level"
+    },
+    {
+      "parameter": 9,
+      "label": "Sub Level"
+    },
+    {
+      "parameter": 12,
+      "label": "LFO Rate"
+    }
+  ]
+}

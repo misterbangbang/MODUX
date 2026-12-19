@@ -1,0 +1,89 @@
+MODUX 0.12.1 — resultados host simulado
+RMS diferencia al cambiar Depth/Feedback/Speed: 0.03499404
+
+changed
+MODUX Legacy Flanger Lite 0.12.1
+status=closed by host
+ready=0 fault=0
+host_sample_rate=44100 guest_sample_rate=11025
+callbacks=2068 input_channels_seen=2
+submitted=516 rendered=516 matched=509 late=0 overruns=0
+input_peak=0.320404 guest_peak=0.266589 output_peak=0.170469
+worker_mean_us=3999 worker_max_us=22111
+quality=0 (0=Lite,1=Eco,2=Full)
+bridge_mix_percent=59
+parameter_updates=8
+
+[plugin] MODUX 0.12.1: Flanger Lite READY
+wrote build0121/test/changed/out.wav: 6.00 s, peak -15.4 dBFS, RMS -27.9 dBFS, CPU 0.16% of real time (this computer)
+peak per second (dBFS): -15 -16 -160 -160 -160 -160
+
+eco
+MODUX Legacy Flanger Lite 0.12.1
+status=closed by host
+ready=0 fault=0
+host_sample_rate=44100 guest_sample_rate=22050
+callbacks=2068 input_channels_seen=2
+submitted=516 rendered=515 matched=509 late=0 overruns=0
+input_peak=0.320404 guest_peak=0.528522 output_peak=0.351144
+worker_mean_us=8015 worker_max_us=17579
+quality=1 (0=Lite,1=Eco,2=Full)
+bridge_mix_percent=59
+parameter_updates=8
+
+[plugin] MODUX 0.12.1: Flanger Lite READY
+wrote build0121/test/eco/out.wav: 6.00 s, peak -9.1 dBFS, RMS -21.7 dBFS, CPU 0.15% of real time (this computer)
+peak per second (dBFS): -9 -9 -160 -160 -160 -160
+
+lite
+MODUX Legacy Flanger Lite 0.12.1
+status=closed by host
+ready=0 fault=0
+host_sample_rate=44100 guest_sample_rate=11025
+callbacks=2068 input_channels_seen=2
+submitted=516 rendered=516 matched=509 late=0 overruns=0
+input_peak=0.320404 guest_peak=0.511442 output_peak=0.338950
+worker_mean_us=4457 worker_max_us=15090
+quality=0 (0=Lite,1=Eco,2=Full)
+bridge_mix_percent=59
+parameter_updates=8
+
+[plugin] MODUX 0.12.1: Flanger Lite READY
+wrote build0121/test/lite/out.wav: 6.00 s, peak -9.4 dBFS, RMS -22.9 dBFS, CPU 0.15% of real time (this computer)
+peak per second (dBFS): -9 -9 -160 -160 -160 -160
+
+missing
+MODUX Legacy Flanger Lite 0.12.1
+status=not started / VST not found / No audio
+ready=0 fault=0
+host_sample_rate=44100 guest_sample_rate=0
+callbacks=2068 input_channels_seen=2
+submitted=0 rendered=0 matched=0 late=0 overruns=0
+input_peak=0.320404 guest_peak=0.000000 output_peak=0.320404
+worker_mean_us=0 worker_max_us=0
+quality=0 (0=Lite,1=Eco,2=Full)
+bridge_mix_percent=59
+parameter_updates=0
+
+[plugin] MODUX FX fail: not started / VST not found / No audio
+[plugin] MODUX 0.12.1: VST not found
+wrote build0121/test/missing/out.wav: 6.00 s, peak -9.9 dBFS, RMS -20.7 dBFS, CPU 0.16% of real time (this computer)
+peak per second (dBFS): -10 -10 -200 -200 -200 -200
+
+rate48
+MODUX Legacy Flanger Lite 0.12.1
+status=closed by host
+ready=0 fault=0
+host_sample_rate=48000 guest_sample_rate=12000
+callbacks=2250 input_channels_seen=2
+submitted=562 rendered=561 matched=555 late=0 overruns=0
+input_peak=0.320404 guest_peak=0.507310 output_peak=0.336042
+worker_mean_us=3808 worker_max_us=13949
+quality=0 (0=Lite,1=Eco,2=Full)
+bridge_mix_percent=59
+parameter_updates=8
+
+[plugin] MODUX 0.12.1: Flanger Lite READY
+host_sim: note: build101/source/test/burst.wav is 44100 Hz, rendering at 48000 Hz without resampling
+wrote build0121/test/rate48/out.wav: 6.00 s, peak -9.5 dBFS, RMS -23.6 dBFS, CPU 0.37% of real time (this computer)
+peak per second (dBFS): -9 -15 -160 -160 -160 -160

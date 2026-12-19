@@ -1,0 +1,513 @@
+{
+  "kit": "amber",
+  "pages": [
+    {
+      "name": "MIX",
+      "controls": [
+        {
+          "param": "Bridge Mix",
+          "widget": "fader"
+        },
+        {
+          "param": "Quality",
+          "widget": "switch"
+        },
+        {
+          "param": "Dry / Wet",
+          "widget": "fader"
+        },
+        {
+          "param": "Output",
+          "widget": "fader"
+        },
+        {
+          "param": "FB Limit",
+          "widget": "knob"
+        },
+        {
+          "param": "Comp Sense",
+          "widget": "knob"
+        },
+        {
+          "param": "Sync BPM",
+          "widget": "knob"
+        },
+        {
+          "param": "Routing",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "DLY1",
+      "controls": [
+        {
+          "param": "In Pan 1",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay 1",
+          "widget": "knob"
+        },
+        {
+          "param": "Filter 1",
+          "widget": "knob"
+        },
+        {
+          "param": "Freq 1",
+          "widget": "knob"
+        },
+        {
+          "param": "Reso 1",
+          "widget": "knob"
+        },
+        {
+          "param": "Damp 1",
+          "widget": "knob"
+        },
+        {
+          "param": "FB 1-1",
+          "widget": "knob"
+        },
+        {
+          "param": "FB 2-1",
+          "widget": "knob"
+        },
+        {
+          "param": "FB 3-1",
+          "widget": "knob"
+        },
+        {
+          "param": "FB 4-1",
+          "widget": "knob"
+        },
+        {
+          "param": "Out Vol 1",
+          "widget": "knob"
+        },
+        {
+          "param": "Out Pan 1",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "DLY2",
+      "controls": [
+        {
+          "param": "In Pan 2",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay 2",
+          "widget": "knob"
+        },
+        {
+          "param": "Filter 2",
+          "widget": "knob"
+        },
+        {
+          "param": "Freq 2",
+          "widget": "knob"
+        },
+        {
+          "param": "Reso 2",
+          "widget": "knob"
+        },
+        {
+          "param": "Damp 2",
+          "widget": "knob"
+        },
+        {
+          "param": "FB 1-2",
+          "widget": "knob"
+        },
+        {
+          "param": "FB 2-2",
+          "widget": "knob"
+        },
+        {
+          "param": "FB 3-2",
+          "widget": "knob"
+        },
+        {
+          "param": "FB 4-2",
+          "widget": "knob"
+        },
+        {
+          "param": "Out Vol 2",
+          "widget": "knob"
+        },
+        {
+          "param": "Out Pan 2",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "DLY3",
+      "controls": [
+        {
+          "param": "In Pan 3",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay 3",
+          "widget": "knob"
+        },
+        {
+          "param": "Filter 3",
+          "widget": "knob"
+        },
+        {
+          "param": "Freq 3",
+          "widget": "knob"
+        },
+        {
+          "param": "Reso 3",
+          "widget": "knob"
+        },
+        {
+          "param": "Damp 3",
+          "widget": "knob"
+        },
+        {
+          "param": "FB 1-3",
+          "widget": "knob"
+        },
+        {
+          "param": "FB 2-3",
+          "widget": "knob"
+        },
+        {
+          "param": "FB 3-3",
+          "widget": "knob"
+        },
+        {
+          "param": "FB 4-3",
+          "widget": "knob"
+        },
+        {
+          "param": "Out Vol 3",
+          "widget": "knob"
+        },
+        {
+          "param": "Out Pan 3",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "DLY4",
+      "controls": [
+        {
+          "param": "In Pan 4",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay 4",
+          "widget": "knob"
+        },
+        {
+          "param": "Filter 4",
+          "widget": "knob"
+        },
+        {
+          "param": "Freq 4",
+          "widget": "knob"
+        },
+        {
+          "param": "Reso 4",
+          "widget": "knob"
+        },
+        {
+          "param": "Damp 4",
+          "widget": "knob"
+        },
+        {
+          "param": "FB 1-4",
+          "widget": "knob"
+        },
+        {
+          "param": "FB 2-4",
+          "widget": "knob"
+        },
+        {
+          "param": "FB 3-4",
+          "widget": "knob"
+        },
+        {
+          "param": "FB 4-4",
+          "widget": "knob"
+        },
+        {
+          "param": "Out Vol 4",
+          "widget": "knob"
+        },
+        {
+          "param": "Out Pan 4",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "LFO1",
+      "controls": [
+        {
+          "param": "L1 Wave",
+          "widget": "knob"
+        },
+        {
+          "param": "L1 Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "L1 Phase",
+          "widget": "knob"
+        },
+        {
+          "param": "L1 Dist",
+          "widget": "knob"
+        },
+        {
+          "param": "L1 Dest0",
+          "widget": "knob"
+        },
+        {
+          "param": "L1 Amt00",
+          "widget": "knob"
+        },
+        {
+          "param": "L1 Amt01",
+          "widget": "knob"
+        },
+        {
+          "param": "L1 Amt02",
+          "widget": "knob"
+        },
+        {
+          "param": "L1 Amt03",
+          "widget": "knob"
+        },
+        {
+          "param": "L1 Dest1",
+          "widget": "knob"
+        },
+        {
+          "param": "L1 Amt10",
+          "widget": "knob"
+        },
+        {
+          "param": "L1 Amt11",
+          "widget": "knob"
+        },
+        {
+          "param": "L1 Amt12",
+          "widget": "knob"
+        },
+        {
+          "param": "L1 Amt13",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "LFO2",
+      "controls": [
+        {
+          "param": "L2 Wave",
+          "widget": "knob"
+        },
+        {
+          "param": "L2 Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "L2 Phase",
+          "widget": "knob"
+        },
+        {
+          "param": "L2 Dist",
+          "widget": "knob"
+        },
+        {
+          "param": "L2 Dest0",
+          "widget": "knob"
+        },
+        {
+          "param": "L2 Amt00",
+          "widget": "knob"
+        },
+        {
+          "param": "L2 Amt01",
+          "widget": "knob"
+        },
+        {
+          "param": "L2 Amt02",
+          "widget": "knob"
+        },
+        {
+          "param": "L2 Amt03",
+          "widget": "knob"
+        },
+        {
+          "param": "L2 Dest1",
+          "widget": "knob"
+        },
+        {
+          "param": "L2 Amt10",
+          "widget": "knob"
+        },
+        {
+          "param": "L2 Amt11",
+          "widget": "knob"
+        },
+        {
+          "param": "L2 Amt12",
+          "widget": "knob"
+        },
+        {
+          "param": "L2 Amt13",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "STEPS",
+      "controls": [
+        {
+          "param": "Step 1",
+          "widget": "knob"
+        },
+        {
+          "param": "Step 2",
+          "widget": "knob"
+        },
+        {
+          "param": "Step 3",
+          "widget": "knob"
+        },
+        {
+          "param": "Step 4",
+          "widget": "knob"
+        },
+        {
+          "param": "Step 5",
+          "widget": "knob"
+        },
+        {
+          "param": "Step 6",
+          "widget": "knob"
+        },
+        {
+          "param": "Step 7",
+          "widget": "knob"
+        },
+        {
+          "param": "Step 8",
+          "widget": "knob"
+        },
+        {
+          "param": "Step 9",
+          "widget": "knob"
+        },
+        {
+          "param": "Step 10",
+          "widget": "knob"
+        },
+        {
+          "param": "Step 11",
+          "widget": "knob"
+        },
+        {
+          "param": "Step 12",
+          "widget": "knob"
+        },
+        {
+          "param": "Step 13",
+          "widget": "knob"
+        },
+        {
+          "param": "Step 14",
+          "widget": "knob"
+        },
+        {
+          "param": "Step 15",
+          "widget": "knob"
+        },
+        {
+          "param": "Step 16",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "SEQ MOD",
+      "controls": [
+        {
+          "param": "Step Time",
+          "widget": "knob"
+        },
+        {
+          "param": "Num Steps",
+          "widget": "knob"
+        },
+        {
+          "param": "Blend",
+          "widget": "knob"
+        },
+        {
+          "param": "Step Shift",
+          "widget": "knob"
+        },
+        {
+          "param": "Seq Dest0",
+          "widget": "knob"
+        },
+        {
+          "param": "Seq Amt00",
+          "widget": "knob"
+        },
+        {
+          "param": "Seq Amt01",
+          "widget": "knob"
+        },
+        {
+          "param": "Seq Amt02",
+          "widget": "knob"
+        },
+        {
+          "param": "Seq Amt03",
+          "widget": "knob"
+        },
+        {
+          "param": "Seq Dest1",
+          "widget": "knob"
+        },
+        {
+          "param": "Seq Amt10",
+          "widget": "knob"
+        },
+        {
+          "param": "Seq Amt11",
+          "widget": "knob"
+        },
+        {
+          "param": "Seq Amt12",
+          "widget": "knob"
+        },
+        {
+          "param": "Seq Amt13",
+          "widget": "knob"
+        }
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff1b1814",
+    "accent": "ff68d3ab",
+    "text": "fff9f3ea",
+    "muted": "ffcfbfa8"
+  },
+  "qlinkGroups": "rows"
+}

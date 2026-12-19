@@ -1,0 +1,5 @@
+MODUX 0.12 - Huellas originales exactas (no se incluyen los DLL)
+
+b062c5fbadb738ac961f7064ef5a9a280ce675249601d1bb1a8468a1b2cad73a  TAL-Flanger.dll (1122304 bytes)
+95749b668682a812354a677601f3d6b97c462f8033ae588cc1878834d93caa63  TAL-Tube.dll (1073152 bytes)
+4b304e632b0ec19ee9c99478d4b11a28da68b81f9d1d0555f47c50c6abbaef3e  TAL-USE.dll (1896448 bytes)

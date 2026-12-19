@@ -1,0 +1,8 @@
+MODUX MFM Safe 0.10.1
+status=not started / VST not found / No audio
+ready=0 fault=0
+host_sample_rate=44100 guest_sample_rate=0
+callbacks=1379 input_channels_seen=2
+submitted=0 rendered=0 matched=0 late=0 overruns=0
+input_peak=0.320404 guest_peak=0.000000 output_peak=0.320404
+worker_mean_us=0 worker_max_us=0

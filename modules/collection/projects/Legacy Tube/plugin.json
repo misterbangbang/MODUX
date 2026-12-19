@@ -1,0 +1,47 @@
+{
+  "name": "Legacy Tube",
+  "manufacturer": "MODUX",
+  "version": "0.12.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "M4TU",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Distortion",
+  "file32": "VST/legacy-tube-arm32.so",
+  "file64": "VST/legacy-tube-arm64.so",
+  "description": "Original Windows VST2 x86 DSP through MODUX worker; safe dry fallback. Experimental.",
+  "author": "MODUX",
+  "url": "",
+  "license": "GPL-2.0-only",
+  "shortName": "Tube",
+  "knobs": [
+    {
+      "parameter": 22,
+      "label": "Safe Mix"
+    },
+    {
+      "parameter": 2,
+      "label": "Input"
+    },
+    {
+      "parameter": 3,
+      "label": "Drive"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 4,
+      "label": "VST Mix"
+    },
+    {
+      "parameter": 5,
+      "label": "VST Vol"
+    },
+    {
+      "parameter": 0,
+      "label": "Output"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Exact dependency archives used for the prebuilt wrappers are distributed in the release asset MODUX_Build_Dependencies.zip. Extract it into the repository root; the archives belong in third_party/. Verify SHA256SUMS. The SDK snapshot is revision 0e1866d (MIT); Unicorn is 2.1.4 (GPLv2 and accompanying notices). See ../licenses/.

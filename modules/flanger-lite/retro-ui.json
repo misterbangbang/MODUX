@@ -1,0 +1,73 @@
+{
+  "kit": {
+    "theme": "cyan",
+    "accent": "ff6fd2c2"
+  },
+  "pages": [
+    {
+      "name": "FLANGER",
+      "controls": [
+        {
+          "param": "Speed",
+          "widget": "knob"
+        },
+        {
+          "param": "Sync Speed",
+          "widget": "knob"
+        },
+        {
+          "param": "Depth",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay",
+          "widget": "knob"
+        },
+        {
+          "param": "Phase",
+          "widget": "knob"
+        },
+        {
+          "param": "Feedback",
+          "widget": "knob"
+        },
+        {
+          "param": "VST Mix",
+          "widget": "knob"
+        },
+        {
+          "param": "VST Volume",
+          "widget": "knob"
+        }
+      ],
+      "background": "retro_identity.png"
+    },
+    {
+      "name": "MIX",
+      "controls": [
+        {
+          "param": "Bridge Mix",
+          "widget": "fader"
+        },
+        {
+          "param": "Output",
+          "widget": "fader"
+        },
+        {
+          "param": "Quality",
+          "widget": "knob"
+        }
+      ],
+      "background": "retro_identity.png"
+    }
+  ],
+  "style": {
+    "background": "ff172224",
+    "accent": "ff6fd2c2",
+    "text": "ffe5efee",
+    "muted": "ffbfd1d1"
+  },
+  "qlinkGroups": "rows",
+  "knobImage": "retro_knob.png",
+  "knobFrames": 127
+}
