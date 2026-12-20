@@ -11,6 +11,35 @@ An independent experimental ARM Linux VST2 instrument for MPC standalone, based 
 - Native ARM32/ARM64 wrappers, source and MPC skins in the build workflow below. The visible plugin name remains **A4000 Diagnostic**, UID H4D1, for compatibility with the successfully tested diagnostic build.
 - Root diagnostic file `MODUX_HERITAGE_DIAG.txt` (when loaded from USB), and Content diagnostics.
 
+## Quick install: firmware identification and sources
+
+1. Download the [complete USB installer](https://github.com/misterbangbang/MODUX/releases/tag/heritage-a4000-v0.2.2.2) (Complete_USB.zip) and extract to the root of your USB. It already contains the ARM adapters, skins, presets and HERITAGE.img.
+2. You need the **Yamaha A4000 OS 1.50 main firmware**, precisely `0475mst1.pgm`. MODUX does not include or grant rights to the firmware. Ask [Yamaha support/downloads](https://download.yamaha.com/) for an authorised copy or use an authorised original update you already have. No current official direct download was located when this guide was prepared.
+3. Historical identification references: [Sweetwater's original A4000 OS update instructions](https://www.sweetwater.com/sweetcare/articles/downloading-installing-latest-os-update-for-a4000/) identify the required filename; [A-Series upstream](https://github.com/sneak-thief/A-Series) identifies the same firmware dependency. The third-party [Alex's Piano Service EPROM archive](https://www.alexanderpeppe.com/eprom-bins/) lists **A4000 - OSv1.5** under Yamaha, archive name `Yamaha - A4000 - OSv1.5.zip`. This is a historical reference, not a Yamaha-authorised distribution channel that MODUX has verified. Only obtain and use firmware where your rights permit.
+4. Extract only `0475mst1.pgm` (not the ZIP, not the macOS metadata file). The firmware used for the reported working tests was **1,358,815 bytes**, SHA-256:
+
+```
+d3f730e49ff1591f4e06e3e9f9aa6a7a1f0e7d1cfab5f742fd1d085d91594957
+```
+
+On Windows, if the USB is drive I:, copy the file to this exact folder, alongside HERITAGE.img:
+
+```
+I:\VST2 Plugins\MODUX Heritage - VST - A4000 Diagnostic\Content\0475mst1.pgm
+```
+
+Verify the file in CMD:
+
+```cmd
+certutil -hashfile "I:\VST2 Plugins\MODUX Heritage - VST - A4000 Diagnostic\Content\0475mst1.pgm" SHA256
+```
+
+The hash identifies the tested file; it is not proof of licensing or official origin. If it differs, do not assume compatibility. Do not execute firmware updater programs or flash the MPC. This is simply a data file read by the emulator.
+
+5. Open **A4000 Diagnostic** in a new project with your supported external-plugin setup and wait for the firmware and sample bank to finish loading.
+
+**Español:** descarga el paquete completo, consigue una copia autorizada del firmware A4000 OS 1.50 (`0475mst1.pgm`), extráela y colócala en Content junto a HERITAGE.img. Arriba tienes referencias históricas, tamaño y SHA-256 del archivo probado. Sin ese archivo el emulador no puede arrancar; no se incluye en MODUX.
+
 ## Compile from source
 
 Dependencies: GCC/G++ with C++20, Python 3 (NumPy for the sample bank), Zig 0.15.2, and the exact SDK snapshot below. This module has its own GPLv3-only license; the Legacy bridge stays GPLv2-only.
