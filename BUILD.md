@@ -18,3 +18,7 @@ g++ -std=c++17 -O2 -I modux_sdk/framework test/host_sim_paced.cpp -lpthread -ldl
 ```
 
 Claw has host_sim_paced.cpp at the module root. Recreate a separate private USB-like test root with VST32 and the native wrapper plugin folder; set MPC_PLUGIN_FOLDER to that folder. Run the simulator with `dump` or `render` using the native .so, and inspect its usage. Do not commit original DLLs, altered test guests or local guest logs. Example MFM command and historical module-specific details are in modules/mfm-safe/README.md; historical reports may mention older paths. This public restructuring has not been independently rebuilt from scratch; verify and report build issues.
+
+## Heritage A4000
+
+The [separate Heritage build guide](modules/heritage-a4000/README.md) uses A-Series and Zig 0.15.2, not Unicorn. It includes the source, exact upstream revision, native skins and sample-bank generation scripts.

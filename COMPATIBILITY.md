@@ -13,6 +13,15 @@ Status is limited to the reported experiments. A UI opening does not prove origi
 
 Detailed native results: [BassLine](modules/bassline/test/performance_results.json), [Claw](modules/claw/presets_results.json), [MFM](modules/mfm-safe/test/), [Flanger](modules/flanger-lite/test/), [Collection](modules/collection/test/).
 
+## Heritage (separate native ARM emulator)
+
+| Module | Version | Physical MPC Live III | Lab evidence |
+|---|---|---|---|
+| A4000 Diagnostic | 0.2.2.1 | User confirmed different instrument and waveform sounds, including after removing the previous A4000 version | 15 choices produced nonzero audio; diagnostic trace records 15 target programs |
+| A4000 Diagnostic | 0.2.2.2 | User confirmed instruments-first update worked | Default Electric Keys sounded without parameter changes; all 15 choices produced audio; ARM32/64 cross-compiled |
+
+Heritage uses user-supplied A4000 firmware and the original A-Series emulator, not the Legacy Windows DLL bridge. No independent hardware test or multi-instance certification.
+
 ## BassLine original verification
 
 The pinned guest is 2,191,360 bytes, Windows PE32 (x86 machine 0x014c), with exports VSTPluginMain and main. SHA-256 is listed in INSTALL.md. The simulator tests with an absent and one-byte-modified guest generated zero rendered audio blocks, as expected. The native wrapper rejects altered binaries. No VST3 or substitute synthesizer is supplied. The project still needs independent replication of the physical result.

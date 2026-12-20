@@ -1,0 +1,154 @@
+{
+  "presets": [
+    {
+      "name": "Electric Keys",
+      "number": 0,
+      "group": "Heritage",
+      "folder": "Keys",
+      "values": {
+        "source": "Keys",
+        "keys": "Electric Keys"
+      }
+    },
+    {
+      "name": "FM Keys",
+      "number": 1,
+      "group": "Heritage",
+      "folder": "Keys",
+      "values": {
+        "source": "Keys",
+        "keys": "FM Keys"
+      }
+    },
+    {
+      "name": "Drawbar Organ",
+      "number": 2,
+      "group": "Heritage",
+      "folder": "Keys",
+      "values": {
+        "source": "Keys",
+        "keys": "Drawbar Organ"
+      }
+    },
+    {
+      "name": "Analog Bass",
+      "number": 3,
+      "group": "Heritage",
+      "folder": "Bass",
+      "values": {
+        "source": "Bass",
+        "bass": "Analog Bass"
+      }
+    },
+    {
+      "name": "Sub Bass",
+      "number": 4,
+      "group": "Heritage",
+      "folder": "Bass",
+      "values": {
+        "source": "Bass",
+        "bass": "Sub Bass"
+      }
+    },
+    {
+      "name": "Marimba",
+      "number": 5,
+      "group": "Heritage",
+      "folder": "Mallets",
+      "values": {
+        "source": "Mallets",
+        "mallets": "Marimba"
+      }
+    },
+    {
+      "name": "Glass Bells",
+      "number": 6,
+      "group": "Heritage",
+      "folder": "Mallets",
+      "values": {
+        "source": "Mallets",
+        "mallets": "Glass Bells"
+      }
+    },
+    {
+      "name": "Soft Pad",
+      "number": 7,
+      "group": "Heritage",
+      "folder": "Textures",
+      "values": {
+        "source": "Textures",
+        "textures": "Soft Pad"
+      }
+    },
+    {
+      "name": "Slow Strings",
+      "number": 8,
+      "group": "Heritage",
+      "folder": "Textures",
+      "values": {
+        "source": "Textures",
+        "textures": "Slow Strings"
+      }
+    },
+    {
+      "name": "String Pluck",
+      "number": 9,
+      "group": "Heritage",
+      "folder": "Textures",
+      "values": {
+        "source": "Textures",
+        "textures": "String Pluck"
+      }
+    },
+    {
+      "name": "Sine",
+      "number": 10,
+      "group": "Heritage",
+      "folder": "Waves",
+      "values": {
+        "source": "Waves",
+        "wave": "Sine"
+      }
+    },
+    {
+      "name": "Saw Up",
+      "number": 11,
+      "group": "Heritage",
+      "folder": "Waves",
+      "values": {
+        "source": "Waves",
+        "wave": "Saw Up"
+      }
+    },
+    {
+      "name": "Square",
+      "number": 12,
+      "group": "Heritage",
+      "folder": "Waves",
+      "values": {
+        "source": "Waves",
+        "wave": "Square"
+      }
+    },
+    {
+      "name": "Triangle",
+      "number": 13,
+      "group": "Heritage",
+      "folder": "Waves",
+      "values": {
+        "source": "Waves",
+        "wave": "Triangle"
+      }
+    },
+    {
+      "name": "Pulse 3",
+      "number": 14,
+      "group": "Heritage",
+      "folder": "Waves",
+      "values": {
+        "source": "Waves",
+        "wave": "Pulse 3"
+      }
+    }
+  ]
+}

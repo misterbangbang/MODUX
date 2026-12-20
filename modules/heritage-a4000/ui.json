@@ -1,0 +1,223 @@
+{
+  "kit": {
+    "theme": "cyan",
+    "accent": "ffb9cc78"
+  },
+  "style": {
+    "background": "ff19232f",
+    "accent": "ffb9cc78",
+    "text": "fff5f8ee",
+    "muted": "ffcadbd6"
+  },
+  "qlinkGroups": "rows",
+  "pages": [
+    {
+      "name": "BANKS",
+      "background": "selectors.png",
+      "controls": [
+        {
+          "param": "Bank",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Wave",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Keys",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Bass",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Mallets",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Textures",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Master",
+          "widget": "knob"
+        },
+        {
+          "param": "Panic",
+          "widget": "switch"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        }
+      ]
+    },
+    {
+      "name": "PLAY",
+      "background": "play.png",
+      "controls": [
+        {
+          "param": "Master",
+          "widget": "knob"
+        },
+        {
+          "param": "Encoder 1",
+          "widget": "knob"
+        },
+        {
+          "param": "Encoder 2",
+          "widget": "knob"
+        },
+        {
+          "param": "Encoder 3",
+          "widget": "knob"
+        },
+        {
+          "param": "Encoder 4",
+          "widget": "knob"
+        },
+        {
+          "param": "Encoder 5",
+          "widget": "knob"
+        },
+        {
+          "param": "Audition",
+          "widget": "switch"
+        },
+        {
+          "param": "Panic",
+          "widget": "switch"
+        },
+        {
+          "param": "Play",
+          "widget": "switch"
+        },
+        {
+          "param": "Edit",
+          "widget": "switch"
+        },
+        {
+          "param": "Disk",
+          "widget": "switch"
+        },
+        {
+          "param": "Utility",
+          "widget": "switch"
+        },
+        {
+          "param": "F1",
+          "widget": "switch"
+        },
+        {
+          "param": "F2",
+          "widget": "switch"
+        },
+        {
+          "param": "F3",
+          "widget": "switch"
+        },
+        {
+          "param": "F4",
+          "widget": "switch"
+        }
+      ]
+    },
+    {
+      "name": "PANEL",
+      "background": "panel.png",
+      "controls": [
+        {
+          "param": "Encoder 1",
+          "widget": "knob"
+        },
+        {
+          "param": "Encoder 2",
+          "widget": "knob"
+        },
+        {
+          "param": "Encoder 3",
+          "widget": "knob"
+        },
+        {
+          "param": "Encoder 4",
+          "widget": "knob"
+        },
+        {
+          "param": "Encoder 5",
+          "widget": "knob"
+        },
+        {
+          "param": "Push 1",
+          "widget": "switch"
+        },
+        {
+          "param": "Push 2",
+          "widget": "switch"
+        },
+        {
+          "param": "Push 3",
+          "widget": "switch"
+        },
+        {
+          "param": "Push 4",
+          "widget": "switch"
+        },
+        {
+          "param": "Push 5",
+          "widget": "switch"
+        },
+        {
+          "param": "F5",
+          "widget": "switch"
+        },
+        {
+          "param": "F6",
+          "widget": "switch"
+        },
+        {
+          "param": "Command",
+          "widget": "switch"
+        },
+        {
+          "param": "Assignable",
+          "widget": "switch"
+        },
+        {
+          "param": "Rec",
+          "widget": "switch"
+        },
+        {
+          "param": "Audition",
+          "widget": "switch"
+        }
+      ]
+    }
+  ]
+}

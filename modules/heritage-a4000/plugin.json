@@ -1,0 +1,18 @@
+{
+  "name": "A4000 Diagnostic",
+  "manufacturer": "MODUX Heritage",
+  "version": "0.2.2.2",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "H4D1",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Sampler",
+  "file32": "VST/a4000-arm32.so",
+  "file64": "VST/a4000-arm64.so",
+  "description": "Experimental native A-Series hardware emulation for MPC; user firmware required.",
+  "author": "MODUX Heritage; A-Series by sneak-thief",
+  "url": "https://github.com/sneak-thief/A-Series",
+  "license": "GPL-3.0-only"
+}
